@@ -142,34 +142,34 @@
             }
         }
 
-        .writing {
+        .posts {
             list-style: none;
             padding: 0;
             margin: 0;
             line-height: 1.6;
         }
 
-        .writing li {
+        .posts li {
             display: flex;
         }
 
         @media (max-width: 600px) {
-            .writing li {
+            .posts li {
                 display: block;
             }
 
-            .writing li + li {
+            .posts li + li {
                 margin-top: 0.75em;
             }
 
-            .writing time {
+            .posts time {
                 display: block;
                 font-size: 0.875em;
                 line-height: 1.4;
             }
         }
 
-        .writing time {
+        .posts time {
             flex-shrink: 0;
             min-width: 7em;
             opacity: 0.6;
@@ -530,11 +530,11 @@
             <p>More on my DJ page: <a href="/maxcontrol/">Max Control</a></p>
         </details>
         {% if site.posts.size > 0 %}
-        <details id="writing">
+        <details id="posts">
             <summary>
-                <h2>Writing</h2>
+                <h2>Posts</h2>
             </summary>
-            <ul class="writing">
+            <ul class="posts">
                 {% for post in site.posts %}
                 <li>
                     <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
